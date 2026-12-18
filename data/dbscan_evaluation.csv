@@ -1,0 +1,2 @@
+eps,min_samples,silhouette,dbi,chi,n_clusters,noise_count,noise_pct,non_noise_count,largest_cluster_pct,selected
+0.8,15,0.7832,0.149,1893.42,3,2267,5.3,40483,94.58,True
